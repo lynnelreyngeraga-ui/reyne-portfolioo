@@ -1,0 +1,487 @@
+
+/* =========================================
+   REYNE PORTFOLIO - POSITION.CSS
+   Layout, navigation and responsive design
+========================================= */
+
+body {
+    padding-top: 75px;
+}
+
+/* HEADER AND NAVIGATION */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 75px;
+    padding: 0 8%;
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.logo {
+    color: var(--white);
+    font-family: "Orbitron", sans-serif;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navbar a {
+    position: relative;
+    color: var(--gray);
+    font-size: 10px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar a::after {
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--green);
+    content: "";
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--green);
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+    width: 100%;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle,
+.menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 37px;
+    height: 37px;
+    color: var(--green);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.theme-toggle:hover,
+.menu-toggle:hover {
+    color: #031008;
+    background: var(--green);
+    border-color: var(--green);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* HOME LAYOUT */
+
+.home {
+    width: 100%;
+}
+
+.home-content,
+.home-image {
+    min-width: 0;
+}
+
+/* ABOUT LAYOUT */
+
+.about-container {
+    width: 100%;
+}
+
+/* SECTION WIDTHS */
+
+.section > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* RESPONSIVE: TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1100px) {
+    .header {
+        padding: 0 5%;
+    }
+
+    .navbar {
+        gap: 14px;
+    }
+
+    .navbar a {
+        font-size: 9px;
+    }
+
+    .section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 850px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 75px;
+        right: -100%;
+        display: flex;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+        width: min(320px, 85%);
+        padding: 15px 22px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-top: 0;
+        border-radius: 0 0 0 12px;
+        box-shadow: var(--shadow);
+        transition: right 0.35s ease;
+    }
+
+    .navbar.active {
+        right: 0;
+    }
+
+    .navbar a {
+        padding: 14px 4px;
+        border-bottom: 1px solid var(--border);
+        font-size: 12px;
+    }
+
+    .navbar a:last-child {
+        border-bottom: 0;
+    }
+
+    .navbar a::after {
+        display: none;
+    }
+
+    .home {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+    }
+
+    .home-content h1 {
+        font-size: clamp(50px, 8vw, 75px);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* RESPONSIVE: MOBILE */
+
+@media (max-width: 650px) {
+    body {
+        padding-top: 68px;
+    }
+
+    .header {
+        height: 68px;
+        padding: 0 5%;
+    }
+
+    .navbar {
+        top: 68px;
+    }
+
+    .section {
+        padding: 80px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 38px;
+    }
+
+    .home {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding-top: 65px;
+        padding-bottom: 75px;
+        text-align: center;
+    }
+
+    .intro-label {
+        justify-content: center;
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .home-content h1 {
+        font-size: clamp(54px, 15vw, 85px);
+        letter-spacing: -3px;
+    }
+
+    .home-content h2 {
+        font-size: 23px;
+    }
+
+    .home-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 12px;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .home-status {
+        justify-content: center;
+        font-size: 7px;
+    }
+
+    .home-image {
+    position: relative;
+    width: 100%;
+    padding-top: 0;
+    margin-top: 10px;
+    overflow: visible;
+}
+
+.id-card-group {
+    position: relative;
+    width: 100%;
+    padding-top: 125px;
+    overflow: visible;
+}
+
+    .image-frame {
+        width: min(290px, 88vw);
+        height: 350px;
+    }
+
+    .about-container,
+    .goals-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-container {
+        gap: 30px;
+    }
+
+    .about-facts {
+        gap: 7px;
+    }
+
+    .about-facts div {
+        padding: 12px 8px;
+    }
+
+    .about-facts p {
+        font-size: 9px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .skill-card {
+        min-height: 205px;
+        padding: 20px 15px;
+    }
+
+    .skill-card h3 {
+        font-size: 12px;
+    }
+
+    .skill-card p {
+        font-size: 10px;
+    }
+
+    .interests-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .interest-card {
+        min-height: 80px;
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .interest-card span {
+        font-size: 24px;
+    }
+
+    .interest-card h3 {
+        font-size: 10px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .project-card {
+        height: 230px;
+    }
+
+    .project-front {
+        padding: 15px;
+    }
+
+    .project-front > i {
+        font-size: 28px;
+    }
+
+    .project-front h3 {
+        font-size: 11px;
+    }
+
+    .project-front p {
+        font-size: 8px;
+    }
+
+    .project-index {
+        top: 12px;
+        left: 12px;
+        font-size: 7px;
+    }
+
+    .flip-hint {
+        font-size: 7px;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-card {
+        padding: 23px;
+    }
+
+    .goal-main {
+        min-height: 290px;
+        padding: 25px;
+    }
+
+    .goal-main h3 {
+        font-size: 18px;
+    }
+
+    .contact-content {
+        padding: 28px 18px;
+    }
+
+    .contact-content h3 {
+        font-size: 17px;
+    }
+
+    .social-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .social-link {
+        min-width: 0;
+        padding: 12px 8px;
+        font-size: 10px;
+    }
+}
+
+/* RESPONSIVE: SMALL PHONES */
+
+@media (max-width: 380px) {
+    .header {
+        padding: 0 4%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .home-content h1 {
+        font-size: 50px;
+    }
+
+    .home-buttons .btn {
+        padding: 12px 14px;
+        font-size: 8px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        height: 250px;
+    }
+
+    .interests-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .home-status {
+        font-size: 6px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

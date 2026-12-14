@@ -1,0 +1,739 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050d09">
+    <title>REYNE | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="padsheet.css">
+    <link rel="stylesheet" href="position.css">
+    <script src="JsScript.js" defer></script>
+</head>
+
+<body>
+    <div class="particles" id="particles"></div>
+    <div class="creatures" id="creatures"></div>
+
+    <header class="header">
+        <a href="#home" class="logo">REYNE<span>.</span></a>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#interests">Interests</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+       <section class="section home glitch-screen" id="home">
+            <div class="home-content reveal">
+                <div class="hero-title">
+                    <h1>HELLO, I'm
+    <span class="glitch" data-text="REYNE.">REYNE.</span>
+</h1>
+            
+                </div>
+
+                <p class="home-description">
+                    An aspiring Software Engineer, creative thinker, and lifelong learner
+                    exploring the world of technology, design, and endless possibilities.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="#about" class="btn">
+                        EXPLORE MORE <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">LET'S CONNECT</a>
+                </div>
+            </div>
+
+           <div class="home-image reveal">
+
+    <!-- ID CARD GROUP: keeps the lanyard and frame connected -->
+    <div class="id-card-group">
+
+        <div class="lanyard">
+            <div class="lanyard-strap">
+                <span>BS INFOTECH • SOFTWARE ENGINEERING</span>
+            </div>
+
+            <div class="lanyard-clip">
+                <div class="clip-ring"></div>
+                <div class="clip-hook"></div>
+            </div>
+        </div>
+
+        <div class="image-frame" id="id-card">
+            <div class="id-card-top">
+                <span class="id-card-hole"></span>
+                <span class="id-card-brand">STUDENT ID 268233</span>
+            </div>
+
+            <img src="images/bubbbb.jpg" alt="Reyne profile picture">
+
+            <div class="id-card-details">
+                <p class="id-card-label">STUDENT IDENTIFICATION</p>
+                <h2>LYNNEL REYNE GERAGA</h2>
+                <p>BS INFORMATION TECHNOLOGY</p>
+                <p>SOFTWARE ENGINEERING • SE 1A</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="section-heading reveal">
+                <p>GET TO KNOW ME</p>
+                <h2>ABOUT <span>ME</span></h2>
+            </div>
+
+            <div class="about-container">
+                <div class="about-text reveal">
+                    <span class="small-tag">WHO AM I?</span>
+                    <h3>A little about <span>Reyne.</span></h3>
+
+                    <p>
+                        I am a BS Information Technology student specializing in Software
+                        Engineering at Aklan State University – Kalibo Campus. I enjoy
+                        exploring technology, learning new things, and turning creative
+                        ideas into meaningful projects.
+                    </p>
+
+                    <p>
+                        Beyond academics, I enjoy photography, graphic design, sports,
+                        scouting, and adventures. These experiences continue to shape
+                        my creativity, confidence, teamwork, and leadership.
+                    </p>
+
+                    <p>
+                        I believe that every experience is an opportunity to learn,
+                        improve, and discover something new.
+                    </p>
+
+                    <h3>FACTS <span>ABOUT ME</span></h3>
+
+                    <div class="about-facts">
+                        <div>
+                            <p>ODM Scout Rank and SCL of Outfit 101</p>
+                        </div>
+                        <div>
+                            <p>Altavas Tolitz & Powerpuffz Badminton Club</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card reveal">
+                    <h3>Educational <span>Background</span></h3>
+
+                    <div class="education-item">
+                        <div>
+                            <span class="education-year">2026 – PRESENT</span>
+                            <h4>Aklan State University</h4>
+                            <p>BS Information Technology</p>
+                            <p>Specialization in Software Engineering</p>
+                            <small>Kalibo Campus • SE 1A</small>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div>
+                            <span class="education-year">2020 – 2024</span>
+                            <h4>Altavas National School</h4>
+                            <p>Junior High School</p>
+                            <small>Star Section 1</small>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div>
+                            <span class="education-year">2024 – 2026</span>
+                            <h4>Altavas National School</h4>
+                            <p>Senior High School</p>
+                            <small>Science, Technology, Engineering & Mathematics</small>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div>
+                            <span class="education-year">2014 – 2015</span>
+                            <h4>Yubo Elementary School</h4>
+
+                            <span class="education-year">2015 – 2020</span>
+                            <h4>Odiong Elementary School</h4>
+
+                            <p>Elementary Education</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="section-heading reveal">
+                <p>WHAT I CAN DO</p>
+                <h2>MY <span>SKILLS</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card reveal">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Creating visual concepts, layouts, and digital designs.</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Capturing moments, perspectives, and creative stories.</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h3>Leadership</h3>
+                    <p>Guiding individuals, taking responsibility, and helping a team achieve common goals.</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-hiking"></i>
+                    </div>
+                    <h3>Outdoor Skills</h3>
+                    <p>Applying basic outdoor knowledge, preparedness, and practical skills during outdoor activities..</p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- INTERESTS -->
+        <section class="section" id="interests">
+            <div class="section-heading reveal">
+                <p>THINGS I ENJOY</p>
+                <h2>MY <span>INTERESTS</span></h2>
+            </div>
+
+            <div class="interests-grid">
+                <div class="interest-card reveal"><span>🐢</span><h3>Turtles</h3></div>
+                <div class="interest-card reveal"><span>🦖</span><h3>Dinosaurs</h3></div>
+                <div class="interest-card reveal"><span>🎨</span><h3>Graphic Design</h3></div>
+                <div class="interest-card reveal"><span>💻</span><h3>Technology</h3></div>
+                <div class="interest-card reveal"><span>📸</span><h3>Photography</h3></div>
+                <div class="interest-card reveal"><span>🏸</span><h3>Badminton</h3></div>
+                <div class="interest-card reveal"><span>⚜️</span><h3>Scouting</h3></div>
+                <div class="interest-card reveal"><span>🥾</span><h3>Hiking</h3></div>
+                <div class="interest-card reveal"><span>🌊</span><h3>Beach</h3></div>
+            </div>
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <div class="section-heading reveal">
+                <p>MY CREATIVE WORK</p>
+                <h2>FEATURED <span>PROJECTS</span></h2>
+                <span class="heading-note">Click a card to flip it.</span>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-pen-nib"></i>
+                            <h3>LOGO DESIGN</h3>
+                            <p>OUTFIT 101 • ANS SCOUT BUILDERS</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/logo.jpg" alt="Outfit 101 Scout Builders logo design">
+                            <span>LOGO DESIGN</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <h3>CREATIVE WORKS</h3>
+                            <p>SOCCOM ALTAVAS</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/scm.jpg" alt="Soccom Altavas publication design">
+                            <span>PUBLICATION DESIGN</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-image"></i>
+                            <h3>GRAPHIC DESIGN</h3>
+                            <p>DIGITAL PUBMAT</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/bsp.jpg" alt="Graphic design project">
+                            <span>GRAPHIC DESIGN</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <h3>CREATIVE WORKS</h3>
+                            <p>DIGITAL EXPERIMENTS</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/masskarra.jpg" alt="Creative digital work">
+                            <span>CREATIVE WORKS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-hourglass"></i>
+                            <h3>COUNTDOWN PUBMAT</h3>
+                            <p>CREATIVE VISUALS</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/oesafpa.jpe" alt="Countdown pubmat">
+                            <span>COUNTDOWN PUBMAT</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <h3>GRADUATION TARPAULIN</h3>
+                            <p>GRADUATION DESIGN</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/tarp.jpe" alt="Graduation tarpaulin design">
+                            <span>GRADUATION TARPAULIN</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <h3>RESEARCH DEFENDED CUTIE</h3>
+                            <p>RESEARCH PUBMAT</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/rdc.jpg" alt="Research pubmat design">
+                            <span>RESEARCH DEFENDED CUTIE</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-newspaper"></i>
+                            <h3>PUBLICATION DESIGN</h3>
+                            <p>DIGITAL EXPERIMENTS</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/icons.jpe" alt="Creative digital work">
+                            <span>CICONS BADMINTON MEN</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <i class="fa-solid fa-newspaper"></i>
+                            <h3>PLATINUM V.4</h3>
+                            <p>ACADEMIC ACHIEVEMENT</p>
+                            <span class="flip-hint">CLICK TO VIEW <i class="fa-solid fa-rotate"></i></span>
+                        </div>
+                        <div class="project-back">
+                            <img src="images/PTV4.jpG" alt="Platinum V.4 academic achievement">
+                            <span>ACADEMIC ACHIEVEMENT</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ACHIEVEMENTS -->
+        <section class="section" id="achievements">
+
+            <div class="section-heading reveal">
+                <p>MILESTONES AND EXPERIENCES</p>
+                <h2>MY <span>ACHIEVEMENTS</span></h2>
+            </div>
+
+
+<!-- BADMINTON JOURNEY -->
+<div class="journey-section reveal" id="badminton-journey">
+
+    <div class="journey-heading">
+        <h3>BADMINTON <span>JOURNEY</span></h3>
+    </div>
+
+    <div class="folder-grid">
+
+        <!-- FOLDER 1 -->
+        <div class="photo-folder" onclick="openBadmintonGallery('badminton1')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/BADMINTON/gr10/bbxi.jpg" alt="Badminton activity photo 1">
+                <img src="ACHIEVEMENTS/BADMINTON/gr10/BX6.jpg" alt="Badminton activity photo 2">
+                <img src="ACHIEVEMENTS/BADMINTON/gr10/bx3.jpg" alt="Badminton activity photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>S.Y. 2023 - 2024</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 2 -->
+        <div class="photo-folder" onclick="openBadmintonGallery('badminton2')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/BADMINTON/gr11/bbx.jpg" alt="Badminton training photo 1">
+                <img src="ACHIEVEMENTS/BADMINTON/gr11/11c.jpg" alt="Badminton training photo 2">
+                <img src="ACHIEVEMENTS/BADMINTON/gr11/11d.jpg" alt="Badminton training photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>S.Y. 2024 - 2025</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 3 -->
+        <div class="photo-folder" onclick="openBadmintonGallery('badminton3')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/BADMINTON/gr12/12c.jpg" alt="Badminton competition photo 1">
+                <img src="ACHIEVEMENTS/BADMINTON/gr12/12e.jpg" alt="Badminton competition photo 2">
+                <img src="ACHIEVEMENTS/BADMINTON/gr12/12f.jpe" alt="Badminton competition photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>S.Y. 2025 - 2026 : FINAL SENIOR YEAR</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 4 -->
+        <div class="photo-folder" onclick="openBadmintonGallery('badminton4')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/BADMINTON/se1/c3.jpe" alt="Badminton memories photo 1">
+                <img src="ACHIEVEMENTS/BADMINTON/se1/12345.jpe" alt="Badminton memories photo 2">
+                <img src="ACHIEVEMENTS/BADMINTON/se1/c4.jpe" alt="Badminton memories photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>ICONS WOMEN'S BADMINTON – COLLEGE JOURNEY</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BADMINTON PHOTO GALLERY VIEW -->
+    <div class="scouting-gallery-view" id="badminton-gallery-view">
+
+        <div class="scouting-gallery-header">
+
+            <button class="back-to-folders" onclick="backToBadmintonFolders()">
+                <i class="fa-solid fa-arrow-left"></i>
+                BACK TO BADMINTON
+            </button>
+
+            <h3 id="badminton-gallery-title">BADMINTON PHOTOS</h3>
+
+            <p id="badminton-gallery-description"></p>
+
+        </div>
+
+        <div class="scouting-gallery-grid" id="badminton-gallery-grid"></div>
+
+    </div>
+
+</div>
+</section>
+
+
+
+
+
+          
+<!-- SCOUTING JOURNEY -->
+<div class="journey-section reveal" id="scouting-journey">
+
+    <div class="journey-heading">
+        <h3>SCOUTING <span>JOURNEY</span></h3>
+    </div>
+
+    <!-- SCOUTING FOLDERS -->
+    <div class="folder-grid">
+
+        <!-- FOLDER 1 -->
+        <div class="photo-folder" onclick="openScoutingGallery('scouting1')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/SCOUTING/oNLINE/oljj.jpe" alt="Scouting photo 1">
+                <img src="ACHIEVEMENTS/SCOUTING/oNLINE/oljj24.jpe" alt="Scouting photo 2">
+                <img src="ACHIEVEMENTS/SCOUTING/oNLINE/olmop.jpe" alt="Scouting photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>VIRTUAL SCOUTING EXPERIENCE</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 2 -->
+        <div class="photo-folder" onclick="openScoutingGallery('scouting2')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/SCOUTING/eco/ob.jpe" alt="Camp photo 1">
+                <img src="ACHIEVEMENTS/SCOUTING/eco/cc.jpe" alt="Camp photo 2">
+                <img src="ACHIEVEMENTS/SCOUTING/eco/tngl.jpe" alt="Camp photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>ENVIRONMENTAL STEWARDSHIP</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 3 -->
+        <div class="photo-folder" onclick="openScoutingGallery('scouting3')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/SCOUTING/frst aid/fad.jpe" alt="Leadership photo 1">
+                <img src="ACHIEVEMENTS/SCOUTING/frst aid/medal.jpe" alt="Leadership photo 2">
+                <img src="ACHIEVEMENTS/SCOUTING/frst aid/nsjfa.jpe" alt="Leadership photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>FIRST AID & EMERGENCY RESPONSE</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 4 -->
+        <div class="photo-folder" onclick="openScoutingGallery('scouting4')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/SCOUTING/youth/csyf.jpe" alt="Scouting event photo 1">
+                <img src="ACHIEVEMENTS/SCOUTING/youth/isyf2.jpe" alt="Scouting event photo 2">
+                <img src="ACHIEVEMENTS/SCOUTING/youth/swa.jpe" alt="Scouting event photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>YOUTH LEADERSHIP & DEVELOPMENT</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 5 -->
+        <div class="photo-folder" onclick="openScoutingGallery('scouting5')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/SCOUTING/psj/2.jpe" alt="Investiture photo 1">
+                <img src="ACHIEVEMENTS/SCOUTING/psj/6.jpe" alt="Investiture photo 2">
+                <img src="ACHIEVEMENTS/SCOUTING/psj/3.jpe" alt="Investiture photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>PROVINCIAL SCOUT JAMBOREE</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 6 -->
+        <div class="photo-folder" onclick="openScoutingGallery('scouting6')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/SCOUTING/nsj/a.jpe" alt="Outfit 101 photo 1">
+                <img src="ACHIEVEMENTS/SCOUTING/nsj/g.jpg" alt="Outfit 101 photo 2">
+                <img src="ACHIEVEMENTS/SCOUTING/nsj/c.jpe" alt="Outfit 101 photo 3">
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>NATIONAL SCOUT JAMBOREE</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOLDER 7 -->
+        <div class="photo-folder" onclick="openScoutingGallery('scouting7')">
+            <div class="folder-photos">
+                <img src="ACHIEVEMENTS/SCOUTING/rank up/ruo.jpe" alt="Memory photo 1">
+                <img src="ACHIEVEMENTS/SCOUTING/rank up/yui.jpe" alt="Memory photo 2">
+               
+            </div>
+            <div class="folder-shape">
+                <div class="folder-tab"></div>
+                <div class="folder-label">
+                    <i class="fa-solid fa-folder"></i>
+                    <h4>ADVANCEMENT</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ONE SHARED SCOUTING GALLERY -->
+    <div class="scouting-gallery-view" id="scouting-gallery-view">
+
+        <div class="scouting-gallery-header">
+
+            <button class="back-to-folders" onclick="backToScoutingFolders()">
+                <i class="fa-solid fa-arrow-left"></i>
+                BACK TO SCOUTING
+            </button>
+
+            <h3 id="scouting-gallery-title">SCOUTING PHOTOS</h3>
+
+            <p id="scouting-gallery-description"></p>
+
+        </div>
+
+        <div class="scouting-gallery-grid" id="scouting-gallery-grid"></div>
+
+    </div>
+
+</div>
+</section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="section-heading reveal">
+                <p>LET'S CONNECT</p>
+                <h2>CONTACT <span>ME</span></h2>
+            </div>
+
+            <div class="contact-content reveal">
+                <div class="contact-symbol">
+                    <i class="fa-regular fa-paper-plane"></i>
+                </div>
+
+                <h3>Have something in mind?</h3>
+
+                <p>
+                    Feel free to connect with me through my social media accounts.
+                    Let's share ideas, experiences, and opportunities!
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.facebook.com/YOUR_USERNAME"
+                       class="social-link facebook"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+
+                    <a href="https://www.instagram.com/nlr.ynexcy"
+                       class="social-link instagram"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+
+                <a href="mailto:lynnelreyngeraga@gmail.com" class="btn email-btn">
+                    <i class="fa-regular fa-envelope"></i>
+                    SEND ME AN EMAIL
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="footer-logo">REYNE<span>.</span></a>
+        <p>Designed & developed with creativity and curiosity.</p>
+        <span>© 2026 REYNE. ALL RIGHTS RESERVED.</span>
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+            <!-- CUSTOM NEON CURSOR -->
+<div class="custom-cursor">
+    <div class="cursor-dot"></div>
+
+</div>
+</body>
+</html>
